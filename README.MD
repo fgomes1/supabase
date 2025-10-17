@@ -4,12 +4,12 @@ Este repositório contém a solução para o teste técnico de Desenvolvedor Jú
 
 ## 1. Descrição do Projeto
 
-O projeto implementa as seguintes funcionalidades principais[cite: 9]:
-- Criação de tabelas para gerenciar clientes, produtos e pedidos[cite: 10].
-- Implementação de Row-Level Security (RLS) para garantir o acesso seguro aos dados[cite: 11].
-- Funções no banco de dados para automatizar o cálculo do total de pedidos[cite: 12].
-- Views para otimizar e simplificar a consulta de dados[cite: 13].
-- Edge Functions para automações, como envio de e-mails e exportação de dados em CSV[cite: 14, 15].
+O projeto implementa as seguintes funcionalidades principais:
+- Criação de tabelas para gerenciar clientes, produtos e pedidos.
+- Implementação de Row-Level Security (RLS) para garantir o acesso seguro aos dados.
+- Funções no banco de dados para automatizar o cálculo do total de pedidos.
+- Views para otimizar e simplificar a consulta de dados.
+- Edge Functions para automações, como envio de e-mails e exportação de dados em CSV.
 
 ## 2. Estrutura do Banco de Dados
 
