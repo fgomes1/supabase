@@ -117,7 +117,11 @@ Tres Edge Functions foram criadas para automações.
     "pedido_id": "COLE_O_UUID_DE_UM_PEDIDO_EXISTENTE_AQUI"
   }
   ```
- 
+ ## 5. Testando com um Cliente REST
+
+Para facilitar os testes das Edge Functions, o projeto inclui a pasta `testes-edges-functions` com um arquivo `requests.rest` pronto para uso com a extensão [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) do VS Code.
+
+Para realizar as requisições, entre em contato pelo e-mail **franciney01@gmail.com** para receber a chave da API (`service_role_key`) e o ID do projeto Supabase. Com essas informações, você poderá preencher as variáveis no arquivo `.rest` e executar os testes sem problemas.
 
 ---
 *Este projeto foi desenvolvido seguindo os critérios de avaliação de funcionamento, código limpo, segurança, desempenho e clareza.*
